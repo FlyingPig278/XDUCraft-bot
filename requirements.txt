@@ -2,7 +2,7 @@
 nonebot-plugin-xducraft-core[onebot] @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-core.git@06e8cd191be4d3a292f3efd5a0354935f243c2f6
 nonebot-plugin-xducraft-happy-bot @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-happy-bot.git@84d1d13c04c8b549fbba63f87aa86683944d4d71
 nonebot-plugin-xducraft-auto-friend @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-auto-friend.git@7570aec18db05702466c543b135d56fb7e15a79f
-nonebot-plugin-xducraft-keyword @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-keyword.git@80ddcead27329661a137236dda984eb0ff784a4b
+nonebot-plugin-xducraft-keyword @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-keyword.git@aea8aafc7b1e1bc3e0c07a5e2f6521b3b7d4e750
 nonebot-plugin-xducraft-pig-bot @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-pig-bot.git@126b2ef5c9055b975bf54c5bdc20ae842d36fb0e
 nonebot-plugin-xducraft-mc-update @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-mc-update.git@8be88f3f8e22a1ccf753ecc8f282b033372ecbf7
 nonebot-plugin-xducraft-invite @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-invite.git@6f8645224ac7b2f05866249910479992b387c82e
