@@ -16,6 +16,7 @@ plugins = [
     "xducraft_keyword",
     "xducraft_pig_bot",
     "xducraft_mc_update",
+    "xducraft_bilibili",
     "xducraft_invite",
     "xducraft_anti_recall",
     "xducraft_wordcloud",

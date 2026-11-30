@@ -102,6 +102,7 @@ ws://127.0.0.1:8080/onebot/v11/ws
 | [网页管理面板](https://github.com/FlyingPig278/nonebot-plugin-xducraft-admin) | 浏览器管理界面，内置前端文件，运行无需 Node.js |
 | [MC 服务器状态](https://github.com/FlyingPig278/nonebot-plugin-xducraft-mc-status) | 服务器状态探测与卡片渲染，群命令 `/mcs` |
 | [MC 更新推送](https://github.com/FlyingPig278/nonebot-plugin-xducraft-mc-update) | Minecraft 版本更新检测与推送 |
+| [B 站订阅](https://github.com/FlyingPig278/nonebot-plugin-xducraft-bilibili) | 按群订阅 UP 主的新视频，推送原版样式卡片和链接 |
 | [猪猪图库与推送](https://github.com/FlyingPig278/nonebot-plugin-xducraft-pig-bot) | PigHub 图库查询与定时推送 |
 | [表情回应](https://github.com/FlyingPig278/nonebot-plugin-xducraft-happy-bot) | 被艾特或回复时贴附表情回应 |
 | [群聊词云](https://github.com/FlyingPig278/nonebot-plugin-xducraft-wordcloud) | 群聊消息分词与每日词云图片生成 |
@@ -158,7 +159,7 @@ nb run
 
 修改单个插件不需要克隆全部仓库。如果只需要修改某个插件，直接克隆该插件对应的独立仓库，并参考该仓库的说明进行开发即可。
 
-`requirements-dev.txt` 声明了全部 12 个同级插件仓库。如需使用该清单进行多仓库联合开发或集成测试，必须将全部 12 个插件仓库与本仓库克隆到同一父目录下：
+如需联合开发或运行集成测试，请将 `requirements-dev.txt` 列出的插件仓库与本仓库克隆到同一父目录下：
 
 ```
 workspace/

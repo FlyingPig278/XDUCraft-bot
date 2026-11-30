@@ -1,4 +1,4 @@
-# Local contributor layout: clone all twelve repositories next to XDUCraft-bot.
+# Local contributor layout: clone the plugin repositories next to XDUCraft-bot.
 nb-cli~=1.4.2
 nonebot2[fastapi]~=2.4.3
 -r requirements-test.txt
@@ -8,6 +8,7 @@ nonebot2[fastapi]~=2.4.3
 -e ../nonebot-plugin-xducraft-keyword[dev]
 -e ../nonebot-plugin-xducraft-pig-bot[dev]
 -e ../nonebot-plugin-xducraft-mc-update[dev]
+-e ../nonebot-plugin-xducraft-bilibili[dev]
 -e ../nonebot-plugin-xducraft-invite[dev]
 -e ../nonebot-plugin-xducraft-anti-recall[dev]
 -e ../nonebot-plugin-xducraft-wordcloud[dev]
