@@ -5,7 +5,7 @@ nonebot-plugin-xducraft-auto-friend @ git+https://github.com/FlyingPig278/nonebo
 nonebot-plugin-xducraft-keyword @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-keyword.git@aea8aafc7b1e1bc3e0c07a5e2f6521b3b7d4e750
 nonebot-plugin-xducraft-pig-bot @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-pig-bot.git@126b2ef5c9055b975bf54c5bdc20ae842d36fb0e
 nonebot-plugin-xducraft-mc-update @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-mc-update.git@8be88f3f8e22a1ccf753ecc8f282b033372ecbf7
-nonebot-plugin-xducraft-bilibili @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-bilibili.git@8c514895ee3da7e3462cb9828ac04f28ac3fd20f
+nonebot-plugin-xducraft-bilibili @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-bilibili.git@5d66902d2af2502451d64babb2d3d72121497dcd
 nonebot-plugin-xducraft-invite @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-invite.git@6f8645224ac7b2f05866249910479992b387c82e
 nonebot-plugin-xducraft-anti-recall @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-anti-recall.git@a50fba94fe294b26621ee8a134d8f2dfd579fb1b
 nonebot-plugin-xducraft-wordcloud @ git+https://github.com/FlyingPig278/nonebot-plugin-xducraft-wordcloud.git@d5fbc169a414a9aca1e63ed711008cbc39a90bf8
